@@ -1,0 +1,6 @@
+results/v8_final.npz standing 20.1 % of the time, at full lock then 82 %
+   25     266s  drove 224/239  clean 238  touched 0  person 0  left 1  49.4 m each, 6.1 s still   wander 0.30
+   50     424s  drove 227/241  clean 239  touched 0  person 0  left 2  50.9 m each, 5.1 s still   wander 0.27
+   75     590s  drove 222/246  clean 239  touched 0  person 0  left 7  50.9 m each, 5.2 s still   wander 0.23
+   77     627s  drove 226/239  clean 238  touched 1  person 0  left 0  53.2 m each, 5.1 s still   wander 0.23
+results/v10_latest.npz standing 9.0 % of the time, at full lock then 22 %

@@ -1,0 +1,17 @@
+starting from results/v4_part1_latest.npz, cost 10. to 30.
+   25      89s  drove 132/236  clean 132  touched 60  person 18  left 26  75.1 m each   wander 0.23
+   50     173s  drove 129/236  clean 130  touched 55  person 22  left 29  73.5 m each   wander 0.23
+   75     257s  drove 140/236  clean 141  touched 43  person 20  left 32  78.7 m each   wander 0.23
+  100     345s  drove 136/235  clean 141  touched 45  person 20  left 29  75.7 m each   wander 0.24
+  125     426s  drove 154/238  clean 155  touched 41  person 18  left 24  83.7 m each   wander 0.24
+  150     511s  drove 149/241  clean 151  touched 48  person 18  left 24  79.8 m each   wander 0.24
+  175     597s  drove 140/238  clean 140  touched 57  person 21  left 20  77.1 m each   wander 0.24
+  200     681s  drove 140/236  clean 141  touched 52  person 12  left 31  78.2 m each   wander 0.24
+  225     768s  drove 145/237  clean 146  touched 49  person 14  left 28  78.8 m each   wander 0.24
+  250     851s  drove 151/237  clean 154  touched 41  person 14  left 28  82.8 m each   wander 0.24
+  275     937s  drove 152/240  clean 154  touched 42  person 11  left 33  78.4 m each   wander 0.24
+  300    1022s  drove 144/246  clean 147  touched 47  person 13  left 39  76.5 m each   wander 0.24
+  325    1101s  drove 144/242  clean 144  touched 41  person 15  left 42  77.2 m each   wander 0.24
+  350    1186s  drove 140/238  clean 146  touched 47  person 12  left 33  78.7 m each   wander 0.25
+  375    1271s  drove 146/241  clean 147  touched 45  person 15  left 34  78.8 m each   wander 0.25
+  400    1354s  drove 161/239  clean 163  touched 39  person 13  left 24  84.5 m each   wander 0.25

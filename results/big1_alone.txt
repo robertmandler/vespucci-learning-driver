@@ -1,0 +1,19 @@
+big1_r1400_strict: 8 of 24 finished clean, 0 touched something, 16 stopped and stayed. 8 laps, 0.7 miles, average 2.2 mph, worst position error 5.3 in
+    {'seed': 2000, 'mount': 'layout 5', 'rocks': 0, 'hills': 0.4, 'laps': 0, 'hits': [], 'lost_in': 4.0, 'said': {'finding its markers before it goes': 25, 'driving': 159, 'can not see the ground ahead': 1, 'too steep to go down': 150}}
+    {'seed': 2001, 'mount': 'layout 5', 'rocks': 4, 'hills': 0.1, 'laps': 0, 'hits': [], 'lost_in': 4.9, 'said': {'finding its markers before it goes': 25, 'driving': 695, 'can not see the ground ahead': 102, 'something in the way': 352}}
+    {'seed': 2002, 'mount': 'layout 5', 'rocks': 6, 'hills': 0.25, 'laps': 0, 'hits': [], 'lost_in': 4.5, 'said': {'finding its markers before it goes': 25, 'driving': 880, 'can not see the ground ahead': 230, 'too steep to go down': 11, 'something in the way': 14}}
+    {'seed': 2003, 'mount': 'layout 5', 'rocks': 8, 'hills': 0.4, 'laps': 0, 'hits': [], 'lost_in': 3.8, 'said': {'finding its markers before it goes': 25, 'driving': 54, 'can not see the ground ahead': 92, 'too steep to go down': 147}}
+    {'seed': 2005, 'mount': 'layout 5', 'rocks': 4, 'hills': 0.25, 'laps': 0, 'hits': [], 'lost_in': 5.7, 'said': {'finding its markers before it goes': 25, 'driving': 480, 'too steep to go down': 148}}
+    {'seed': 2006, 'mount': 'layout 5', 'rocks': 6, 'hills': 0.4, 'laps': 0, 'hits': [], 'lost_in': 4.2, 'said': {'finding its markers before it goes': 24, 'driving': 408, 'too steep to go down': 153}}
+    {'seed': 2007, 'mount': 'layout 5', 'rocks': 8, 'hills': 0.1, 'laps': 0, 'hits': [], 'lost_in': 5.5, 'said': {'finding its markers before it goes': 25, 'can not see the ground ahead': 239, 'driving': 843, 'something in the way': 50}}
+    {'seed': 2009, 'mount': 'layout 5', 'rocks': 4, 'hills': 0.4, 'laps': 0, 'hits': [], 'lost_in': 4.3, 'said': {'finding its markers before it goes': 25, 'driving': 53, 'too steep to go down': 150}}
+    {'seed': 2011, 'mount': 'layout 5', 'rocks': 8, 'hills': 0.25, 'laps': 0, 'hits': [], 'lost_in': 4.3, 'said': {'finding its markers before it goes': 25, 'driving': 955, 'can not see the ground ahead': 155, 'something in the way': 30}}
+    {'seed': 2012, 'mount': 'layout 5', 'rocks': 0, 'hills': 0.4, 'laps': 0, 'hits': [], 'lost_in': 4.1, 'said': {'finding its markers before it goes': 25, 'driving': 165, 'can not see the ground ahead': 87, 'too steep to go down': 232}}
+    {'seed': 2015, 'mount': 'layout 5', 'rocks': 8, 'hills': 0.4, 'laps': 0, 'hits': [], 'lost_in': 3.9, 'said': {'finding its markers before it goes': 25, 'driving': 622, 'can not see the ground ahead': 375}}
+    {'seed': 2018, 'mount': 'layout 5', 'rocks': 6, 'hills': 0.4, 'laps': 0, 'hits': [], 'lost_in': 5.6, 'said': {'finding its markers before it goes': 25, 'driving': 932, 'can not see the ground ahead': 191, 'too steep to go down': 3}}
+    {'seed': 2020, 'mount': 'layout 5', 'rocks': 0, 'hills': 0.25, 'laps': 0, 'hits': [], 'lost_in': 3.7, 'said': {'finding its markers before it goes': 25, 'driving': 39, 'can not see the ground ahead': 16, 'too steep to go down': 152}}
+    {'seed': 2021, 'mount': 'layout 5', 'rocks': 4, 'hills': 0.4, 'laps': 0, 'hits': [], 'lost_in': 3.3, 'said': {'finding its markers before it goes': 25, 'driving': 185, 'can not see the ground ahead': 50, 'too steep to go down': 147}}
+    {'seed': 2022, 'mount': 'layout 5', 'rocks': 6, 'hills': 0.1, 'laps': 0, 'hits': [], 'lost_in': 3.3, 'said': {'finding its markers before it goes': 25, 'driving': 883, 'can not see the ground ahead': 241}}
+    {'seed': 2023, 'mount': 'layout 5', 'rocks': 8, 'hills': 0.25, 'laps': 0, 'hits': [], 'lost_in': 4.5, 'said': {'finding its markers before it goes': 24, 'driving': 504, 'can not see the ground ahead': 131, 'something in the way': 158, 'too steep to go down': 148}}
+people sent 0  rolled into 0
+took 429

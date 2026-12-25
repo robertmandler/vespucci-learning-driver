@@ -1,0 +1,234 @@
+[
+{
+"seed": 2001,
+"mount": "layout 5",
+"wanted": 1,
+"lap_m": 71,
+"rocks": 4,
+"hills": 0.1,
+"eased": 0,
+"closest_in": 8.8,
+"seconds": 46.5,
+"laps": 1,
+"hits": [],
+"touched": 0,
+"miles": 0.042,
+"mph": 3.2,
+"top_mph": 3.9,
+"off_in": [
+26.4,
+37.6,
+38.9
+],
+"lost_in": 3.9,
+"still_s": 2.2,
+"said": {
+"finding its markers before it goes": 25,
+"driving": 533
+},
+"ms": 46.4
+},
+{
+"seed": 2002,
+"mount": "layout 5",
+"wanted": 1,
+"lap_m": 70,
+"rocks": 6,
+"hills": 0.25,
+"eased": 0,
+"closest_in": 6.2,
+"seconds": 47.1,
+"laps": 1,
+"hits": [],
+"touched": 0,
+"miles": 0.042,
+"mph": 3.2,
+"top_mph": 3.9,
+"off_in": [
+17.8,
+39.7,
+41.8
+],
+"lost_in": 4.5,
+"still_s": 2.2,
+"said": {
+"finding its markers before it goes": 25,
+"driving": 540
+},
+"ms": 47.3
+},
+{
+"seed": 2003,
+"mount": "layout 5",
+"wanted": 1,
+"lap_m": 71,
+"rocks": 8,
+"hills": 0.4,
+"eased": 0,
+"closest_in": 5.6,
+"seconds": 48.4,
+"laps": 1,
+"hits": [],
+"touched": 0,
+"miles": 0.044,
+"mph": 3.2,
+"top_mph": 4.1,
+"off_in": [
+25.7,
+88.7,
+91.2
+],
+"lost_in": 3.9,
+"still_s": 2.2,
+"said": {
+"finding its markers before it goes": 25,
+"driving": 556
+},
+"ms": 46.2
+},
+{
+"seed": 2004,
+"mount": "layout 5",
+"wanted": 1,
+"lap_m": 70,
+"rocks": 0,
+"hills": 0.1,
+"eased": 0,
+"closest_in": 19.7,
+"seconds": 45.7,
+"laps": 1,
+"hits": [],
+"touched": 0,
+"miles": 0.041,
+"mph": 3.2,
+"top_mph": 3.9,
+"off_in": [
+25.3,
+30.5,
+32.4
+],
+"lost_in": 4.0,
+"still_s": 2.2,
+"said": {
+"finding its markers before it goes": 25,
+"driving": 523
+},
+"ms": 47.2
+},
+{
+"seed": 2005,
+"mount": "layout 5",
+"wanted": 1,
+"lap_m": 70,
+"rocks": 4,
+"hills": 0.25,
+"eased": 0,
+"closest_in": 5.6,
+"seconds": 46.5,
+"laps": 1,
+"hits": [],
+"touched": 0,
+"miles": 0.042,
+"mph": 3.3,
+"top_mph": 3.8,
+"off_in": [
+19.1,
+30.0,
+34.8
+],
+"lost_in": 5.7,
+"still_s": 2.2,
+"said": {
+"finding its markers before it goes": 25,
+"driving": 533
+},
+"ms": 46.5
+},
+{
+"seed": 2006,
+"mount": "layout 5",
+"wanted": 1,
+"lap_m": 71,
+"rocks": 6,
+"hills": 0.4,
+"eased": 0,
+"closest_in": 2.0,
+"seconds": 47.5,
+"laps": 1,
+"hits": [],
+"touched": 0,
+"miles": 0.043,
+"mph": 3.3,
+"top_mph": 3.8,
+"off_in": [
+14.4,
+31.7,
+35.1
+],
+"lost_in": 4.1,
+"still_s": 2.1,
+"said": {
+"finding its markers before it goes": 24,
+"driving": 546
+},
+"ms": 46.2
+},
+{
+"seed": 2007,
+"mount": "layout 5",
+"wanted": 1,
+"lap_m": 70,
+"rocks": 8,
+"hills": 0.1,
+"eased": 0,
+"closest_in": 5.6,
+"seconds": 48.4,
+"laps": 1,
+"hits": [],
+"touched": 0,
+"miles": 0.043,
+"mph": 3.2,
+"top_mph": 3.9,
+"off_in": [
+14.2,
+32.8,
+37.4
+],
+"lost_in": 5.7,
+"still_s": 2.2,
+"said": {
+"finding its markers before it goes": 25,
+"driving": 556
+},
+"ms": 46.6
+},
+{
+"seed": 2008,
+"mount": "layout 5",
+"wanted": 1,
+"lap_m": 70,
+"rocks": 0,
+"hills": 0.25,
+"eased": 0,
+"closest_in": 17.6,
+"seconds": 45.8,
+"laps": 1,
+"hits": [],
+"touched": 0,
+"miles": 0.041,
+"mph": 3.2,
+"top_mph": 3.8,
+"off_in": [
+25.6,
+33.6,
+35.8
+],
+"lost_in": 4.6,
+"still_s": 2.1,
+"said": {
+"finding its markers before it goes": 24,
+"driving": 526
+},
+"ms": 45.9
+}
+]

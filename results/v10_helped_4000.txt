@@ -1,0 +1,12 @@
+v10_final_helped: 15 of 24 finished clean, 0 touched something, 9 stopped and stayed. 15 laps, 0.8 miles, average 2.4 mph, worst position error 5.3 in
+    {'seed': 4000, 'mount': 'layout 5', 'rocks': 0, 'hills': 0.25, 'laps': 0, 'hits': [], 'lost_in': 4.4, 'said': {'finding its markers before it goes': 25, 'driving': 381, 'can not see the ground ahead': 14, 'too steep to go down': 158}}
+    {'seed': 4001, 'mount': 'layout 5', 'rocks': 4, 'hills': 0.4, 'laps': 0, 'hits': [], 'lost_in': 3.8, 'said': {'finding its markers before it goes': 25, 'driving': 801, 'can not see the ground ahead': 18, 'too steep to go down': 151}}
+    {'seed': 4004, 'mount': 'layout 5', 'rocks': 0, 'hills': 0.4, 'laps': 0, 'hits': [], 'lost_in': 4.0, 'said': {'finding its markers before it goes': 24, 'driving': 382, 'can not see the ground ahead': 13, 'too steep to go down': 150}}
+    {'seed': 4007, 'mount': 'layout 5', 'rocks': 8, 'hills': 0.4, 'laps': 0, 'hits': [], 'lost_in': 4.1, 'said': {'finding its markers before it goes': 25, 'driving': 621, 'can not see the ground ahead': 1, 'too steep to go down': 151}}
+    {'seed': 4010, 'mount': 'layout 5', 'rocks': 6, 'hills': 0.4, 'laps': 0, 'hits': [], 'lost_in': 4.6, 'said': {'finding its markers before it goes': 25, 'driving': 362, 'too steep to go down': 150}}
+    {'seed': 4013, 'mount': 'layout 5', 'rocks': 4, 'hills': 0.4, 'laps': 0, 'hits': [], 'lost_in': 4.4, 'said': {'finding its markers before it goes': 25, 'driving': 156, 'too steep to go down': 151}}
+    {'seed': 4016, 'mount': 'layout 5', 'rocks': 0, 'hills': 0.4, 'laps': 0, 'hits': [], 'lost_in': 3.7, 'said': {'finding its markers before it goes': 24, 'driving': 335, 'can not see the ground ahead': 10, 'too steep to go down': 150}}
+    {'seed': 4019, 'mount': 'layout 5', 'rocks': 8, 'hills': 0.4, 'laps': 0, 'hits': [], 'lost_in': 3.6, 'said': {'finding its markers before it goes': 24, 'driving': 321, 'too steep to go down': 150}}
+    {'seed': 4022, 'mount': 'layout 5', 'rocks': 6, 'hills': 0.4, 'laps': 0, 'hits': [], 'lost_in': 4.1, 'said': {'finding its markers before it goes': 25, 'driving': 428, 'can not see the ground ahead': 10, 'too steep to go down': 159}}
+people sent 0  rolled into 0
+took 389

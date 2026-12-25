@@ -1,0 +1,5 @@
+3001 off: same as before {'off': (0, np.float64(30.2)), 'on': (0, np.float64(23.2)), 'wrong': (0, np.float64(35.7))}
+3009 off: same as before {'off': (0, np.float64(35.4)), 'on': (1, np.float64(5.5)), 'wrong': (1, np.float64(33.0))}
+3015 off: same as before {'off': (1, np.float64(23.2)), 'on': (1, np.float64(7.0)), 'wrong': (0, np.float64(42.4))}
+3021 off: same as before {'off': (1, np.float64(16.7)), 'on': (1, np.float64(4.8)), 'wrong': (0, np.float64(42.2))}
+seconds still, all four: {'off': np.float64(105.5), 'on': np.float64(40.5), 'wrong': np.float64(153.3)} | ok

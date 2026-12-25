@@ -1,0 +1,11 @@
+v10_final_helped: 16 of 24 finished clean, 0 touched something, 8 stopped and stayed. 16 laps, 0.8 miles, average 2.4 mph, worst position error 5.4 in
+    {'seed': 5000, 'mount': 'layout 5', 'rocks': 0, 'hills': 0.4, 'laps': 0, 'hits': [], 'lost_in': 3.6, 'said': {'finding its markers before it goes': 25, 'driving': 252, 'can not see the ground ahead': 1, 'too steep to go down': 150}}
+    {'seed': 5003, 'mount': 'layout 5', 'rocks': 8, 'hills': 0.4, 'laps': 0, 'hits': [], 'lost_in': 4.7, 'said': {'finding its markers before it goes': 24, 'can not see the ground ahead': 18, 'driving': 146, 'too steep to go down': 151}}
+    {'seed': 5006, 'mount': 'layout 5', 'rocks': 6, 'hills': 0.4, 'laps': 0, 'hits': [], 'lost_in': 5.7, 'said': {'finding its markers before it goes': 25, 'driving': 118, 'can not see the ground ahead': 2, 'too steep to go down': 151}}
+    {'seed': 5009, 'mount': 'layout 5', 'rocks': 4, 'hills': 0.4, 'laps': 0, 'hits': [], 'lost_in': 5.0, 'said': {'finding its markers before it goes': 25, 'driving': 479, 'too steep to go down': 150}}
+    {'seed': 5011, 'mount': 'layout 5', 'rocks': 8, 'hills': 0.25, 'laps': 0, 'hits': [], 'lost_in': 3.3, 'said': {'finding its markers before it goes': 25, 'driving': 181, 'can not see the ground ahead': 1, 'too steep to go down': 152}}
+    {'seed': 5015, 'mount': 'layout 5', 'rocks': 8, 'hills': 0.4, 'laps': 0, 'hits': [], 'lost_in': 3.7, 'said': {'finding its markers before it goes': 25, 'driving': 170, 'can not see the ground ahead': 8, 'something in the way': 3, 'too steep to go down': 152}}
+    {'seed': 5017, 'mount': 'layout 5', 'rocks': 4, 'hills': 0.25, 'laps': 0, 'hits': [], 'lost_in': 3.5, 'said': {'finding its markers before it goes': 25, 'driving': 294, 'can not see the ground ahead': 1, 'too steep to go down': 150}}
+    {'seed': 5018, 'mount': 'layout 5', 'rocks': 6, 'hills': 0.4, 'laps': 0, 'hits': [], 'lost_in': 3.8, 'said': {'finding its markers before it goes': 25, 'driving': 162, 'too steep to go down': 150}}
+people sent 0  rolled into 0
+took 338

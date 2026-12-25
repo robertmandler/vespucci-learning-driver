@@ -1,0 +1,4 @@
+starting from None
+   25     259s  drove 16/238  clean 16  touched 49  person 150  left 23  23.7 m each   wander 0.44
+   50     493s  drove 21/238  clean 21  touched 33  person 151  left 33  34.0 m each   wander 0.41
+   75     795s  drove 16/236  clean 16  touched 37  person 146  left 37  32.6 m each   wander 0.39

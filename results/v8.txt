@@ -1,0 +1,10 @@
+starting from results/v8_start.npz, cost 30 to 30
+   25     123s  drove 219/240  clean 238  touched 2  person 0  left 0  59.8 m each, 6.6 s still   wander 0.15
+   50     266s  drove 218/233  clean 232  touched 1  person 0  left 0  63.8 m each, 6.1 s still   wander 0.15
+   75     409s  drove 225/246  clean 242  touched 2  person 2  left 0  61.3 m each, 6.5 s still   wander 0.15
+  100     531s  drove 215/239  clean 236  touched 1  person 0  left 2  60.3 m each, 6.9 s still   wander 0.14
+  125     660s  drove 215/232  clean 229  touched 2  person 0  left 1  62.9 m each, 5.7 s still   wander 0.14
+  150     772s  drove 233/245  clean 244  touched 0  person 0  left 1  63.6 m each, 5.3 s still   wander 0.14
+  175     902s  drove 227/237  clean 236  touched 0  person 0  left 1  65.1 m each, 5.5 s still   wander 0.14
+  200    1039s  drove 228/242  clean 240  touched 1  person 0  left 1  61.9 m each, 5.6 s still   wander 0.14
+  225    1179s  drove 235/242  clean 238  touched 3  person 0  left 1  64.9 m each, 4.5 s still   wander 0.13

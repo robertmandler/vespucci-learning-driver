@@ -1,0 +1,1 @@
+Tried 24 December 2026 and not used. People who walk off can stay in the truck's map as ghosts, so it parks. The fix let 4 of 24 finish against 7 without. stays_under_nose.py is NOT a working test: its wrong-on-purpose driver passed too.

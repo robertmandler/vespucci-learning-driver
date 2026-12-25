@@ -1,0 +1,4 @@
+carrying on from results/hills_people_round80.npz
+   20     110s  clean 125/242  touched 16  person 96  left 5  24.5 m each   wander 0.42
+   40     227s  clean 185/236  touched 2  person 49  left 0  11.3 m each   wander 0.41
+   60     405s  clean 203/239  touched 1  person 35  left 0  9.7 m each   wander 0.41

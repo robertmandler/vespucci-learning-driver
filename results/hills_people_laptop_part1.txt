@@ -1,0 +1,17 @@
+knows nothing: {'tries': 229, 'clean': 0, 'touched': 81, 'person': 44, 'left': 104, 'metres': 4.5}
+   40     445s  clean 39/243  touched 48  person 143  left 13  17.0 m each   wander 0.45
+   80     904s  clean 132/243  touched 13  person 88  left 10  18.7 m each   wander 0.41
+Traceback (most recent call last):
+  File "<string>", line 4, in <module>
+    train(B,768,10**6,'results/hills_people_laptop.npz',0,many=400,say=40,seconds=9000)
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\willa\Documents\Delia-Vault\Vespucci\Learning_Driver_1\learn.py", line 53, in train
+    T.start(e); o = xp.where(e[:, None], T.look(), o2) if bool(e.any()) else o2; R.append(r); E.append(e)
+    ~~~~~~~^^^
+  File "C:\Users\willa\Documents\Delia-Vault\Vespucci\Learning_Driver_1\practice_truck.py", line 107, in start
+    self.walk_in(who[:, None] & (self.px == self.px)); g = self.gaps(); bad = who & (g < .15); self.v = xp.where(bad, B.zeros(n), self.v); seen = self.clear(); self.old = xp.where(who[:, None], seen, self.old); self.told = xp.where(who[:, None], seen, self.told); self.dead = bad     # set down on a rock: that try ends at once and does not count
+                                                                                                                                                  ~~~~~~~~~~^^
+  File "C:\Users\willa\Documents\Delia-Vault\Vespucci\Learning_Driver_1\practice_truck.py", line 116, in clear
+    a = self.h[:, None]+self.aim[None]; C, S = xp.cos(a)[:, :, None], xp.sin(a)[:, :, None]; f, l = dx[:, None]*C+dy[:, None]*S, dy[:, None]*C-dx[:, None]*S; q = T[:, None, :, 2]**2-l*l
+                                                                                                    ~~~~~~~~~~~~~^~~~~~~~~~~~~~
+numpy._core._exceptions._ArrayMemoryError: Unable to allocate 12.0 MiB for an array with shape (768, 32, 64) and data type float64

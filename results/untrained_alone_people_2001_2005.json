@@ -1,0 +1,191 @@
+[
+{
+"seed": 2001,
+"mount": "layout 5",
+"wanted": 1,
+"lap_m": 71,
+"rocks": 4,
+"hills": 0.1,
+"people": 13,
+"person_in": 31.8,
+"rolling_into_person": 0,
+"network_drove": 0.98,
+"closest_in": 2.0,
+"seconds": 97.8,
+"laps": 0,
+"hits": [],
+"touched": 0,
+"miles": 0.065,
+"mph": 2.4,
+"top_mph": 2.5,
+"off_in": [
+1594.1,
+3386.5,
+3581.4
+],
+"lost_in": 177.6,
+"still_s": 2.2,
+"said": {
+"finding its markers before it goes": 25,
+"driving": 84,
+"something in the way": 147,
+"can not see the ground ahead": 10,
+"nothing new from the eyes": 907,
+"lost: can not find its markers": 1
+},
+"ms": 19.4
+},
+{
+"seed": 2002,
+"mount": "layout 5",
+"wanted": 1,
+"lap_m": 70,
+"rocks": 6,
+"hills": 0.25,
+"people": 14,
+"person_in": -7.7,
+"rolling_into_person": 18,
+"network_drove": 0.98,
+"closest_in": 3.9,
+"seconds": 96.7,
+"laps": 0,
+"hits": [
+[
+6.27,
+"person",
+1.09
+],
+[
+6.29,
+"person",
+1.09
+],
+[
+6.31,
+"person",
+1.09
+]
+],
+"touched": 18,
+"miles": 0.065,
+"mph": 2.4,
+"top_mph": 2.5,
+"off_in": [
+1494.2,
+3195.9,
+3377.8
+],
+"lost_in": 285.6,
+"still_s": 2.2,
+"said": {
+"finding its markers before it goes": 25,
+"driving": 81,
+"something in the way": 155,
+"can not see the ground ahead": 13,
+"nothing new from the eyes": 886
+},
+"ms": 19.3
+},
+{
+"seed": 2003,
+"mount": "layout 5",
+"wanted": 1,
+"lap_m": 71,
+"rocks": 8,
+"hills": 0.4,
+"people": 14,
+"person_in": 5.3,
+"rolling_into_person": 0,
+"network_drove": 0.98,
+"closest_in": 0.0,
+"seconds": 97.3,
+"laps": 0,
+"hits": [
+[
+4.63,
+"thing",
+1.09
+],
+[
+4.65,
+"thing",
+1.09
+],
+[
+4.67,
+"thing",
+1.09
+]
+],
+"touched": 53,
+"miles": 0.065,
+"mph": 2.4,
+"top_mph": 3.0,
+"off_in": [
+1370.1,
+3145.9,
+3337.4
+],
+"lost_in": 213.3,
+"still_s": 2.2,
+"said": {
+"finding its markers before it goes": 25,
+"driving": 84,
+"too steep to go down": 46,
+"something in the way": 116,
+"can not see the ground ahead": 9,
+"nothing new from the eyes": 888
+},
+"ms": 19.2
+},
+{
+"seed": 2004,
+"mount": "layout 5",
+"wanted": 1,
+"lap_m": 70,
+"rocks": 0,
+"hills": 0.1,
+"people": 3,
+"person_in": -9.3,
+"rolling_into_person": 44,
+"network_drove": 0.87,
+"closest_in": 5.9,
+"seconds": 21.2,
+"laps": 0,
+"hits": [
+[
+6.15,
+"person",
+1.09
+],
+[
+6.17,
+"person",
+1.09
+],
+[
+6.19,
+"person",
+1.09
+]
+],
+"touched": 44,
+"miles": 0.012,
+"mph": 2.1,
+"top_mph": 2.5,
+"off_in": [
+138.2,
+467.2,
+492.7
+],
+"lost_in": 5.9,
+"still_s": 2.2,
+"said": {
+"finding its markers before it goes": 25,
+"driving": 89,
+"something in the way": 131,
+"lost: can not find its markers": 9
+},
+"ms": 27.6
+}
+]
